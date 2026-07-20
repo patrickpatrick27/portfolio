@@ -47,9 +47,8 @@ const projects: Project[] = [
       "Multi-source business intelligence dashboard for a UK speech therapy company, integrating Ninox, GoHighLevel, and Xero into a single operations view with KPI reporting and time-range filtering.",
     stack: ["Next.js", "TypeScript", "Supabase", "Ninox API", "GoHighLevel API", "Xero API"],
     status: "confidential",
-    image: "",
+    image: "/projects/unlocking-language.png",
     mockup: "browser",
-    placeholder: true,
     category: "dev",
   },
   {
@@ -58,9 +57,8 @@ const projects: Project[] = [
       "Claude-powered hiring chatbot and full-stack web platform for a pre-launch US remote hiring marketplace. Built with the Anthropic Claude API for conversational candidate intake.",
     stack: ["Next.js", "TypeScript", "Supabase", "Claude API", "React"],
     status: "confidential",
-    image: "",
+    image: "/projects/heyva.png",
     mockup: "browser",
-    placeholder: true,
     category: "dev",
   },
   {
@@ -116,14 +114,23 @@ const projects: Project[] = [
     category: "dev",
   },
   {
+    name: "Make Calendar Automation",
+    description:
+      "AI-powered Gmail-to-Google Calendar automation using Make.com and Make AI Toolkit. Watches inbound emails, extracts event details via AI, routes by event type, and auto-creates calendar entries with attendee handling.",
+    stack: ["Make.com", "Make AI Toolkit", "Gmail API", "Google Calendar API", "Google Sheets"],
+    status: "confidential",
+    image: "/projects/make-calendar.png",
+    mockup: "browser",
+    category: "automation",
+  },
+  {
     name: "Advergreen WhatsApp Pipeline",
     description:
       "Automated WhatsApp Business API integration for a Singapore digital agency, routing and logging inbound client inquiries into CRM pipelines via webhooks and Pabbly.",
     stack: ["Pabbly", "WhatsApp Business API", "Airtable", "Webhooks"],
     status: "confidential",
-    image: "",
+    image: "/projects/advergreen.png",
     mockup: "browser",
-    placeholder: true,
     category: "automation",
   },
   {
@@ -164,8 +171,8 @@ const statusConfig: Record<Status, { label: string; className: string }> = {
 
 const tabs: { label: string; value: "all" | Category }[] = [
   { label: "All", value: "all" },
-  { label: "Dev & Websites", value: "dev" },
-  { label: "Systems & Automations", value: "automation" },
+  { label: "Web, Apps & Dashboards", value: "dev" },
+  { label: "Automations & Scripts", value: "automation" },
 ];
 
 function ExternalLinkIcon() {

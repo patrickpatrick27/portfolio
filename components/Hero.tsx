@@ -58,7 +58,7 @@ export default function Hero() {
           style={{ animationDelay: "480ms" }}
         >
           {[
-            "12 total projects",
+            "13 total projects",
             "5 active clients",
             "UK · US · Singapore · Philippines",
           ].map((chip) => (
