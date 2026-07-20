@@ -30,7 +30,7 @@ export default function Hero() {
         >
           Full-stack developer and automation engineer based in the Philippines.
           I ship real products: dashboards, mobile apps, automation pipelines,
-          used daily by companies in the UK, US, and locally.
+          used daily by companies in the UK, US, Singapore, and locally.
         </p>
         <div
           className="flex flex-wrap justify-center gap-3 mb-8 animate-fade-in-up"
@@ -58,9 +58,9 @@ export default function Hero() {
           style={{ animationDelay: "480ms" }}
         >
           {[
-            "9 total projects",
-            "3 international clients",
-            "UK · US · Philippines",
+            "12 total projects",
+            "5 active clients",
+            "UK · US · Singapore · Philippines",
           ].map((chip) => (
             <span key={chip} className="px-3 py-1 bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-sm rounded-full border border-blue-100 dark:border-blue-900">
               {chip}

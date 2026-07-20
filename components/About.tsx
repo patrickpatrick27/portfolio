@@ -53,7 +53,7 @@ export default function About() {
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
               I&apos;m a 21-year-old Computer Engineering student at Cavite State University
               (graduating February 2027, GPA 1.58/1.00, Philippine scale where 1.0 is highest),
-              currently building production software for three international clients simultaneously
+              currently building production software for multiple international clients simultaneously
               while still in school.
             </p>
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
@@ -61,7 +61,7 @@ export default function About() {
               and internal tooling: the kind of systems that actually run
               businesses. I was appointed technical team lead at my primary UK
               client within my first month. My clients are based in the UK, the
-              US, and the Philippines.
+              US, Singapore, and the Philippines.
             </p>
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
               I use Claude Code and Gemini CLI daily as part of my workflow. I
