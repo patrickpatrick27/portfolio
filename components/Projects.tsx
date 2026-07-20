@@ -44,7 +44,7 @@ const projects: Project[] = [
   {
     name: "Unlocking Language Dashboard",
     description:
-      "Multi-source business intelligence dashboard for a UK speech therapy company, integrating Ninox, GoHighLevel, and Xero into a single operations view with KPI reporting and time-range filtering.",
+      "Multi-source business intelligence dashboard for a UK speech therapy company, integrating Ninox, GoHighLevel, and Xero into a single operations view with KPI reporting and time-range filtering. Tracks 702 active clients and 21,054 sessions.",
     stack: ["Next.js", "TypeScript", "Supabase", "Ninox API", "GoHighLevel API", "Xero API"],
     status: "confidential",
     image: "/projects/unlocking-language.png",
@@ -84,7 +84,7 @@ const projects: Project[] = [
   {
     name: "AquaLink",
     description:
-      "Flutter delivery management app with role-based views for dispatchers and customers, real-time order tracking, offline-first architecture, and an analytics dashboard.",
+      "Flutter delivery management app with role-based views for dispatchers and customers, real-time order tracking, offline-first architecture, and an analytics dashboard. Tracks ₱100,000+ in deliveries and 2,500+ total gallons monthly.",
     stack: ["Flutter", "Dart", "Supabase", "Hive"],
     status: "internal",
     image: "/projects/image11.jpg",
@@ -116,7 +116,7 @@ const projects: Project[] = [
   {
     name: "Make Calendar Automation",
     description:
-      "AI-powered Gmail-to-Google Calendar automation using Make.com and Make AI Toolkit. Watches inbound emails, extracts event details via AI, routes by event type, and auto-creates calendar entries with attendee handling.",
+      "AI-powered Gmail-to-Google Calendar automation using Make.com and Make AI Toolkit. Watches inbound emails, extracts event details via AI, routes by event type, and auto-creates calendar entries with attendee handling. Processes 450+ emails per month, auto-creating 60-70 calendar events across 4 family calendars.",
     stack: ["Make.com", "Make AI Toolkit", "Gmail API", "Google Calendar API", "Google Sheets"],
     status: "confidential",
     image: "/projects/make-calendar.png",
@@ -126,7 +126,7 @@ const projects: Project[] = [
   {
     name: "Advergreen WhatsApp Pipeline",
     description:
-      "Automated WhatsApp Business API integration for a Singapore digital agency, routing and logging inbound client inquiries into CRM pipelines via webhooks and Pabbly.",
+      "Automated WhatsApp Business API integration for a Singapore digital agency, routing and logging inbound client inquiries into CRM pipelines via webhooks and Pabbly. Automatically captures structured lead data (housing type, nationality preference, requirements) from WhatsApp into the CRM.",
     stack: ["Pabbly", "WhatsApp Business API", "Airtable", "Webhooks"],
     status: "confidential",
     image: "/projects/advergreen.png",
@@ -136,7 +136,7 @@ const projects: Project[] = [
   {
     name: "OLJ Job Scout Bot",
     description:
-      "24/7 Python automation agent that monitors OnlineJobs.ph and delivers real-time Telegram alerts for matched job listings, deployed as a Linux systemd service.",
+      "24/7 Python automation agent that monitors OnlineJobs.ph and delivers real-time Telegram alerts for matched job listings, deployed as a Linux systemd service. Monitors 5,000-8,000+ active listings daily.",
     stack: ["Python", "BeautifulSoup", "HTTPX", "SQLite", "Telegram Bot API", "Linux systemd"],
     status: "github",
     image: "/projects/image13.png",
@@ -147,7 +147,7 @@ const projects: Project[] = [
   {
     name: "Google Apps Script Inventory System",
     description:
-      "Automated warehouse inventory monitoring for a Philippine telecoms company, reducing data entry from hours to minutes via Google Sheets automation.",
+      "Automated warehouse inventory monitoring for a Philippine telecoms company, reducing inventory data entry from 4 hours to 20-30 minutes via Google Sheets automation.",
     stack: ["Google Apps Script", "Google Sheets", "Google Workspace APIs"],
     status: "internal",
     image: "/projects/image14.png",
