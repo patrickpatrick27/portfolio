@@ -21,6 +21,16 @@ const testimonials = [
     initials: "AR",
     letterUrl: null,
   },
+  {
+    quote:
+      "Dave has been a reliable and proactive technical teammate. He’s detail-oriented, communicates clearly, and is comfortable taking ownership of real product issues from triage through resolution. I’ve especially appreciated his ability to work through bug reports, investigate root causes, and keep momentum without needing constant hand-holding. He is dependable, thoughtful, and easy to collaborate with. When given a clear task list, he moves quickly, asks good questions when needed, and follows through. I’d recommend Dave to anyone looking for a trustworthy developer or technical operator who can help keep projects moving and handle production-facing work with care.",
+    name: "Cruz Arnett",
+    role: "Founder",
+    company: "Stagera.ai",
+    location: "US",
+    initials: "CA",
+    letterUrl: null,
+  },
 ];
 
 export default function Testimonials() {
