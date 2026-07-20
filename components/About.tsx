@@ -51,21 +51,22 @@ export default function About() {
           </div>
           <div className="flex-1 space-y-4">
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-              I&apos;m a 21-year-old Computer Engineering student at Cavite State University
-              (graduating February 2027, GPA 1.58/1.00, Philippine scale where 1.0 is highest),
-              currently building production software for multiple international clients simultaneously
-              while still in school.
+              At 21, I&apos;m delivering production software for multiple international
+              clients simultaneously, while completing a Computer Engineering degree
+              at Cavite State University (GPA 1.58/1.00, graduating February 2027;
+              on the Philippine grading scale, 1.0 is the highest distinction).
             </p>
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-              I specialize in full-stack development, automation engineering,
-              and internal tooling: the kind of systems that actually run
-              businesses. I was appointed technical team lead at my primary UK
-              client within my first month. My clients are based in the UK, the
-              US, Singapore, and the Philippines.
+              My work spans full-stack development, automation engineering, and
+              internal tooling: systems built to handle real business operations
+              at scale. Within my first month with my primary UK client, I was
+              appointed technical team lead. I currently work with clients across
+              the UK, the US, Singapore, and the Philippines.
             </p>
             <p className="text-gray-600 dark:text-gray-400 leading-relaxed">
-              I use Claude Code and Gemini CLI daily as part of my workflow. I
-              build fast and ship clean.
+              I integrate Claude Code and Gemini CLI as core parts of my
+              engineering workflow, using AI tooling to move faster without
+              sacrificing output quality.
             </p>
             <div className="pt-4">
               <h3 className="font-semibold text-gray-900 dark:text-gray-100 mb-4">

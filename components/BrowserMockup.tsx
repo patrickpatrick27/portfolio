@@ -27,8 +27,8 @@ export default function BrowserMockup({ src, alt, confidential, priority }: Prop
           src={src}
           alt={alt}
           fill
-          className={`object-cover object-top transition-opacity duration-500 ${loaded ? "opacity-100" : "opacity-0"} ${confidential ? "scale-105 blur-sm" : ""}`}
-          sizes="(max-width: 768px) 100vw, 50vw"
+          className={`object-cover object-top transition-opacity duration-75 ${loaded ? "opacity-100" : "opacity-0"} ${confidential ? "scale-105 blur-sm" : ""}`}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 600px"
           priority={priority}
           onLoad={() => setLoaded(true)}
         />

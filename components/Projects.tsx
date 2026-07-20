@@ -236,7 +236,7 @@ export default function Projects() {
             return (
               <AnimateIn
                 key={project.name}
-                delay={i * 60}
+                delay={i * 30}
                 className={`flex flex-col ${featured ? "md:col-span-2" : ""}`}
               >
                 <div
