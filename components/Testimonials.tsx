@@ -34,6 +34,17 @@ const testimonials = [
     logoUrl: "/logos/stagera.png",
     letterUrl: null,
   },
+  {
+    quote:
+      "Dave has been a great asset to our business. He consistently delivers high-quality work, pays close attention to detail, and is thorough in his approach. He communicates clearly throughout the project process and is always organized and proactive — exactly what you want in a technical contractor.",
+    name: "Gideon Leong",
+    role: "Owner",
+    company: "Advergreen Digital",
+    location: "SG",
+    initials: "GL",
+    logoUrl: "/logos/advergreen.png",
+    letterUrl: null,
+  },
 ];
 
 export default function Testimonials() {
